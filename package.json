@@ -1,0 +1,13 @@
+{
+  "name": "coastal-run-rooms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rooms for playing Coastal Run together",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
